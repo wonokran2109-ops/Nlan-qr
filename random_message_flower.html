@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Random Message</title>
+<style>
+body{
+    background: #faf8ff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.container{
+    background:white;
+    width:80%;
+    max-width:500px;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(0,0,0,0.08);
+    position:relative;
+    text-align:center;
+    font-size:20px;
+    color:#444;
+}
+
+/* pastel flower corners */
+.container:before, .container:after{
+    content:"🌸";
+    font-size:40px;
+    position:absolute;
+}
+.container:before{
+    top:-10px; left:-10px;
+}
+.container:after{
+    bottom:-10px; right:-10px;
+}
+</style>
+</head>
+<body>
+<div class="container" id="msgBox"></div>
+
+<script>
+let msgs=[
+"You are my sunshine in the darkest night.",
+"I got a feeling that tonight’s gonna be a good night.",
+"Cause you're a sky full of stars.",
+"I'm dancing in the dark with you between my arms.",
+"Love me like you do, touch me like you do."
+];
+document.getElementById("msgBox").innerText = msgs[Math.floor(Math.random()*msgs.length)];
+</script>
+
+</body>
+</html>
